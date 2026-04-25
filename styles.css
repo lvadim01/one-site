@@ -795,7 +795,7 @@ p {
   }
 
   h2 {
-    max-width: 11ch;
+    max-width: none;
   }
 
   .hero-notes {
@@ -808,12 +808,25 @@ p {
 
   .hero-photo-card {
     width: 100%;
+    aspect-ratio: auto;
+    overflow: visible;
+  }
+
+  .hero-photo-card img {
+    aspect-ratio: 0.9;
+    height: auto;
   }
 
   .note-top,
   .note-bottom {
     position: static;
     margin: 14px;
+  }
+
+  .hero-actions .button,
+  .hero-actions .text-link {
+    width: 100%;
+    text-align: center;
   }
 
   .offer-card {
