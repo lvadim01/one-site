@@ -126,7 +126,7 @@ body::before {
 
 main {
   display: grid;
-  gap: 30px;
+  gap: 24px;
   padding-top: 28px;
 }
 
@@ -159,8 +159,8 @@ section {
   grid-template-columns: 1.15fr 0.85fr;
   align-items: center;
   gap: 28px;
-  min-height: 82vh;
-  padding: 64px;
+  min-height: 74vh;
+  padding: 56px;
 }
 
 .eyebrow {
@@ -365,7 +365,7 @@ p {
 .support,
 .offers,
 .contact-card {
-  padding: 52px;
+  padding: 46px;
 }
 
 .section-intro {
@@ -438,11 +438,11 @@ p {
 }
 
 .story-photo.large {
-  min-height: 520px;
+  min-height: 440px;
 }
 
 .story-photo.small {
-  min-height: 280px;
+  min-height: 220px;
 }
 
 .pill-cloud {
@@ -457,6 +457,7 @@ p {
   grid-template-columns: 0.95fr 1.05fr;
   gap: 18px;
   margin-top: 28px;
+  align-items: start;
 }
 
 .boundary-card,
@@ -472,11 +473,16 @@ p {
 .signal-card {
   display: grid;
   align-content: center;
-  min-height: 180px;
+  min-height: 150px;
 }
 
 .support-photo {
-  min-height: 440px;
+  min-height: 320px;
+}
+
+.support-photo-wide {
+  margin-top: 18px;
+  min-height: 300px;
 }
 
 .offer-grid {
@@ -493,7 +499,7 @@ p {
 
 .offer-card {
   position: relative;
-  min-height: 330px;
+  min-height: 0;
   padding: 28px;
   overflow: hidden;
 }
@@ -617,7 +623,7 @@ p {
 }
 
 .process-panel {
-  padding: 52px;
+  padding: 44px;
   border-radius: var(--radius-xl);
   background:
     radial-gradient(circle at top right, rgba(180, 192, 143, 0.22), transparent 20%),
@@ -642,6 +648,7 @@ p {
   padding: 24px;
   background: rgba(255, 247, 241, 0.06);
   border-color: rgba(255, 233, 221, 0.1);
+  min-height: 190px;
 }
 
 .process-item span {
@@ -733,7 +740,7 @@ p {
 
   .hero {
     min-height: auto;
-    padding: 40px 28px;
+    padding: 36px 24px;
   }
 
   .story,
@@ -741,7 +748,7 @@ p {
   .offers,
   .process-panel,
   .contact-card {
-    padding: 34px 24px;
+    padding: 30px 22px;
   }
 
   .story-copy {
@@ -751,7 +758,11 @@ p {
   .story-photo.large,
   .story-photo.small,
   .support-photo {
-    min-height: 340px;
+    min-height: 300px;
+  }
+
+  .support-photo-wide {
+    min-height: 260px;
   }
 
   .offer-split {
@@ -759,7 +770,7 @@ p {
   }
 
   .offer-side-photo {
-    min-height: 360px;
+    min-height: 300px;
   }
 
   .contact-card {
@@ -803,7 +814,7 @@ p {
   }
 
   .portrait-card {
-    aspect-ratio: 0.9;
+    aspect-ratio: 0.95;
   }
 
   .hero-photo-card {
@@ -830,7 +841,20 @@ p {
   }
 
   .offer-card {
-    min-height: 280px;
+    min-height: 0;
+    padding: 24px 20px;
+  }
+
+  .story-photo.large,
+  .story-photo.small,
+  .support-photo,
+  .support-photo-wide,
+  .offer-side-photo {
+    min-height: 220px;
+  }
+
+  .process-item {
+    min-height: 0;
   }
 
   .site-footer {
